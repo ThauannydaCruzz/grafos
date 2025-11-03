@@ -37,10 +37,11 @@ As três versões possuem métodos para:
 
 ## 👥 Integrantes do Projeto
 
-| Nome                              | Função / Contribuição Principal                     |
-|-----------------------------------|------------------------------------------------------|
-| **Thauanny da Cruz Oliveira**     | Estrutura do código, testes e documentação           |
-| **Ana Júlia Pereira Romera**      | Implementação da matriz de adjacência                |
-| **Sophia Mattos**                 | Implementação da lista de adjacência                 |
-| **Gabriela Akemi Rejane**         | Revisão e análise comparativa das estruturas         |
+| Nome                              | RA      | Função / Contribuição Principal                      |
+|-----------------------------------|---------|------------------------------------------------------|
+| **Thauanny da Cruz Oliveira**     | 2002166 | Estrutura do código, testes e documentação           |
+| **Ana Júlia Pereira Romera**      | 1986827 | Implementação da matriz de adjacência                |
+| **Sophia Mattos**                 | 2001960 | Implementação da lista de adjacência                 |
+| **Gabriela Akemi Rejane**         | 2017418 | Revisão e análise comparativa das estruturas         |
+
 
